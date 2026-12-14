@@ -1,4 +1,5 @@
-#!/usr/bin/env python3
+MariaDB connection failed: 2003: Can't connect to MySQL server on 'localhost:3306' (Errno 10061: No connection could be made because the target machine actively refused it)
+[✗] Make sure MariaDB is running: sudo systemctl start mariadb
 """
 METATRON - metatron.py
 Main CLI entry point. Wires db.py + tools.py + search.py + llm.py together.
